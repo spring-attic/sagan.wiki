@@ -5,7 +5,7 @@ _Get started_
    - [[Get the source]]
    - [[Install JDK 8]]
  - [[Run the site locally]]
- - [[Import into IDEA or Eclipse]]
+ - [[Import into IDEA or Spring Tools Suite]]
  - [[Build everything]]
  - [[Enable search locally]]
 
