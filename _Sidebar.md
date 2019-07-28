@@ -7,6 +7,7 @@ _Get started_
  - [[Run the site locally]]
  - [[Import into IDEA or Spring Tools Suite]]
  - [[Build everything]]
+ - [[Run the Renderer Service]]
  - [[Enable search locally]]
 
 _Run on Cloud Foundry_
