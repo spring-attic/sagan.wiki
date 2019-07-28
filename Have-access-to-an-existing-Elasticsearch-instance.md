@@ -16,7 +16,7 @@ If [[running locally an Elasticsearch instance|Set up and initialize an Elastics
 
 ElasticSearch's website has [good documentation on how to set it up as a service](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup.html) on Linux or Windows. For production environments, relying on several instances (a cluster) is a good way to improve performance and reliability - but this is beyond the scope of this documentation. 
 
-But you can also create a hosted ElasticSearch instance with existing providers, such as [qbox.io](http://qbox.io/).
+You might also be able to create a hosted ElasticSearch instance with existing providers, such as [qbox.io](http://qbox.io/), but most of them no longer support the older versions of ElasticSearch (we need 1.7).
 
 Once this step is finished, you should have a URL for this new ElasticSearch.
 

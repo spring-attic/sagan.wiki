@@ -1,39 +1,28 @@
 ### Goal
 
-Install and configure an ElasticSearch instance that will be used by sagan-site.
+Install and configure an ElasticSearch instance that will be used by sagan-site. The app uses a really old version of ElasticSearch so we have to take care to get the old binaries. The easiest way to do that is using Docker.
 
 ### Prerequisites
 
- - _None_
+ - [Docker](https://docs.docker.com/install/) and [Docker Compose](https://docs.docker.com/compose/)
 
 ### Steps
 
-#### Install ElasticSearch
+### Create a Docker Compose Configuration
 
-Download and extract [ElasticSearch binaries](http://www.elasticsearch.org/downloads/0-90-12/) into a directory.
+Here is an example `docker-compose.yml`:
 
-> _**Note:** Sagan requires Elasticsearch 0.90.x to enable search_
+    elasticsearch:
+      image: quay.io/trackmaven/elasticsearch:1.7
+      ports:
+       - "9200:9200"
+        - "9300:9300"
 
-    $ cd elasticsearch-0.90.12
-    $ ./bin/elasticsearch -v
-      Version: 0.90.12, Build: 26feed7/2014-02-25T15:38:23Z, JVM: 1.8.0
-
-#### Install ElasticSearch plugins (optional)
-
-You can locally install plugins that will help you to inspect indices and types.
-The [elasticsearch-head plugin](http://mobz.github.io/elasticsearch-head/) is quite useful for this task.
-
-    $ cd elasticsearch-0.90.12
-    $ ./bin/plugin -install mobz/elasticsearch-head
-      -> Installing mobz/elasticsearch-head...
-      Trying https://github.com/mobz/elasticsearch-head/archive/master.zip...
-      Downloading .......................................................DONE
-
-The complete list of existing plugins is available on the [ElasticSearch website](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/modules-plugins.html#known-plugins)
+Notice the old, old version label (`1.7`). These old binaries are no longer supported by Elastic, but are still available in Dockerhub.
 
 #### Run ElasticSearch
 
-    $ ./bin/elasticsearch -f
+    $ docker-compose up
 
 Check that the instance is running:
 
