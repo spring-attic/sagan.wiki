@@ -50,3 +50,5 @@ You should now be able to visit the site at http://[host].cfapps.io and browse a
 
 At this point, the app is running against an in-memory H2 database and in-memory cache.
 You may want to [[Configure Marketplace services]].
+
+It is also running without a renderer service. To see guides and create blog entries you need the renderer to be running and connected via the `sagan.site.renderer.service-url` configuration property. The `site-renderer` is another app in the same repo, and it can be built and deployed in the same way as the main site. The manifest files that are used to run the site in production are in `concourse/manifests`.
