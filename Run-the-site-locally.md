@@ -10,7 +10,7 @@ Run the Sagan site application locally, so that it can be browsed at <http://loc
 
 #### Run the site locally from your IDE
 
-Create a new run configuration with the class `sagan.SiteApplication`.
+Create a new run configuration with the class `sagan.SiteApplication`. It might help to run `./gradlew build` from the top level directory first, in case your IDE doesn't know how to build all the dependencies. In IntelliJ you also might need to configure the launcher to run within the module working directory (i.e. from `sagan-site`).
 
 Then use this run configuration to start the site!
 
