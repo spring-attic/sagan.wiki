@@ -12,19 +12,27 @@ Out of the box, an attempt to run searches on Cloud Foundry will fail, resulting
 
 ### Steps
 
-> _**Note:** These steps assume use of the public Cloud Foundry instance at http://run.pivotal.io and its marketplace._
+> _**Note:** These steps use Cloud Foundry to run Elastic Search as an app. It isn't a great idea tio do that in production unles you have some more control over the persistent storage for the app._
 
-#### Add a Redis Marketplace service
+#### Add a service
 
-1. Visit the Cloud Foundry console at http://run.pivotal.io
-1. Click on the space where the site is running per the prerequisites section
-1. Click 'Add' in the Services section of the page
-1. Click 'Plan Options' on the 'Searchly Elasticsearch' service
-1. Select the service level. You can try things out with a _Starter instance_ with 5MB, but indexing all Sagan content (especially all blog posts and javadocs) can take up to 200-300MB.
-1. Click 'Buy this Plan'
-1. Name the instance 'sagan-search'
-1. Assign it to the correct space
-1. Choose your application in the 'Bind to an App' form.
+Run Elastic Search as an app:
+
+    $ cf push elastic --random-route --docker-image quay.io/trackmaven/elasticsearch:1.7
+
+Pick out the route assigned from the console or by running:
+
+	$ cf routes
+
+You can verify that it is working by curling the route from the command line (you should get back JSON and a 200 OK). Now recreate the index using the script in `util` directory (same as when you [[enable search locally]]) using that route. E.g:
+
+    $ cd util
+	$ ./recreate-elasticsearch-index.sh https://elastic-random-route.cfapps.io sagan
+
+Create a user provided service called "sagan-search" pointing to the same route and bind it to the app. E.g:
+
+    $ cf cups sagan-search -p '{"connection": {"uri": "https://elastic-random-route.cfapps.io"}}'
+    $ cf bind-service $APP_NAME sagan-search
 
 #### Restart the app to pick up new properties
 
