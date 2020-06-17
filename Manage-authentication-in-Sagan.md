@@ -4,14 +4,14 @@ Customize the authentication configuration in your Sagan app, to access the admi
 
 ### Background
 
-Sagan has an admin web interface (to manage team members, projects, blog posts...) and exposes [Spring Boot Actuator Endpoints](https://github.com/spring-projects/spring-boot/blob/master/spring-boot-docs/src/main/asciidoc/production-ready-features.adoc#endpoints).
+Sagan has an admin web interface (to manage team members, projects, blog posts...) and exposes [Spring Boot Actuator Endpoints](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready).
 
 Both features can require customization when running Sagan for your own team!
 
 ### Prerequisites
 
 1. You must be able to [[run the site locally]] or [[run the site on Cloud Foundry]].
-2. You must be a member of an existing team in a [GitHub organization](https://help.github.com/categories/2/articles), or [create an organization](https://help.github.com/articles/creating-a-new-organization-account--2) and [add team members](https://help.github.com/articles/adding-organization-members-to-a-team).
+2. You must be a member of an existing team in a GitHub organization, or [create an organization](https://help.github.com/en/github/setting-up-and-managing-organizations-and-teams/creating-a-new-organization-from-scratch) and [add team members](https://help.github.com/en/github/setting-up-and-managing-organizations-and-teams/managing-membership-in-your-organization).
 
 
 ### Steps
@@ -20,7 +20,7 @@ Both features can require customization when running Sagan for your own team!
 
 #### Change the admin password for Actuator Endpoints
 
-As mentioned in [Spring Boot's documentation](https://github.com/spring-projects/spring-boot/blob/master/spring-boot-docs/src/main/asciidoc/production-ready-features.adoc#exposing-sensitive-endpoints), sensitive endpoints are protected by authentication; and unless configured specifically, a default password is generated at startup.
+As mentioned in [Spring Boot's documentation](https://docs.spring.io/spring-boot/docs/1.5.x/reference/html/production-ready-endpoints.html), sensitive endpoints are protected by authentication; and unless configured specifically, a default password is generated at startup.
 
 Since we're deploying to several Cloud Foundry instances, Sagan is defining an application-wide password in `application.yml`:
 
@@ -37,7 +37,7 @@ Or udpate your Cloud Foundry environment variables:
     $ cf set-env sagan ADMIN_PASSWORD carlsagan
     $ cf restart sagan
 
-Once done, [Endpoints](https://github.com/spring-projects/spring-boot/blob/master/spring-boot-docs/src/main/asciidoc/production-ready-features.adoc#endpoints) such as <http://yourname-sagan.cfapps.io/env> will be made available with the configured credentials: e.g. login `user` and password `carlsagan`.
+Once done, [Endpoints](https://docs.spring.io/spring-boot/docs/1.5.x/reference/html/production-ready-endpoints.html) such as <http://yourname-sagan.cfapps.io/env> will be made available with the configured credentials: e.g. login `user` and password `carlsagan`.
 
 #### Configure the GitHub organization in Sagan
 
