@@ -14,7 +14,6 @@ _Run on Cloud Foundry_
  - [[Get started with Cloud Foundry]]
  - [[Run the site on Cloud Foundry]]
  - [[Configure Marketplace services]]
- - [[Enable search on Cloud Foundry]]
  - [[Manage authentication in Sagan]]
 
 
