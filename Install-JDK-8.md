@@ -10,7 +10,7 @@ _None_
 
 #### Install
 
-1. [Download and install JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+1. [Download and install JDK 8](https://adoptopenjdk.net/)
 2. Once installed, verify that JDK binaries are properly on your PATH:
 
 ```
