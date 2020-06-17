@@ -38,4 +38,4 @@ Now, go to <http://localhost:8080> and you should see homepage. Click around and
 
 ### Next steps
 
-At this point, you may want to [[build everything]] or [[import into IDEA or Eclipse]] if you have not already.
+At this point, you may want to [[build everything]] or [[import into IDEA or Spring Tools Suite]] if you have not already.
