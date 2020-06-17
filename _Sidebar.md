@@ -8,7 +8,6 @@ _Get started_
  - [[Import into IDEA or Spring Tools Suite]]
  - [[Build everything]]
  - [[Run the Renderer Service]]
- - [[Enable search locally]]
 
 _Run on Cloud Foundry_
  - [[Get started with Cloud Foundry]]
