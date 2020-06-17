@@ -28,5 +28,5 @@ BUILD SUCCESSFUL
 
 ### Next steps
 
-You're now ready to [[import into IDEA or Eclipse]] or you can [[run the site locally]] straight away.
+You're now ready to [[import into IDEA or Spring Tools Suite]] or you can [[run the site locally]] straight away.
 
