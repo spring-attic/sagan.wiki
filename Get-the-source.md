@@ -46,18 +46,6 @@ If you do not wish to create your own fork of the repository, you can always clo
 > _**Note:** This approach does not require you to have a GitHub account; it only requires that you have Git installed._
 
 
-#### Option 3: Check out using Subversion
-
-If using Subversion is more convenient for you than Git, you can check out the sources with the following command:
-
-    $ svn checkout https://github.com/spring-io/sagan
-
-
-#### Option 4: Download and unpack zip file
-
-Simply download and unpack <https://github.com/spring-io/sagan/archive/master.zip> in the directory of your choice.
-
-
 ### Next steps
 
 Complete the other steps in [[set up environment]] if you have not done so already. Then [[run the site locally]]. Browse the wiki to see what else is possible.
