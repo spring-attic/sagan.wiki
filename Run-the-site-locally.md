@@ -33,7 +33,7 @@ sagan.SiteApplication : Started SiteApplication
 
 Now, go to <http://localhost:8080> and you should see homepage. Click around and explore a bit—you should find the site is identical in every way to what you see at [spring.io](http://spring.io).
 
-> _**Note:** The exceptions to the above are rendering guides and blogs and also search. Out of the gate, you'll get 500 errors when you try to perform a search, the guides will be empty and blogs will also fail to compile. To remedy this, you'll need to [[enable search locally]] and [[run the renderer service]]._
+> _**Note:** The exceptions to the above are rendering guides and blogs. Out of the gate, you'll get 500 errors when you try to list the guides and blogs will also fail to compile. To remedy this, you'll need to [[run the renderer service]]._
 
 
 ### Next steps
