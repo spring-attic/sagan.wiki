@@ -23,7 +23,7 @@ From the root directory of your sagan repository, run the following:
 > _**Tip:** New to Gradle? Check out [[Gradle tips]]!_
 
 ```
-./gradlew :sagan-site:bootRun
+SPRING_PROFILES_ACTIVE=standalone ./gradlew :sagan-site:bootRun
 ```
 
 After a few seconds, you should see:
