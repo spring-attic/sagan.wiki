@@ -1,6 +1,6 @@
 ### Goal
 
-Install JDK 8, which Sagan depends on to build and run.
+Install JDK 11, which Sagan depends on to build and run.
 
 ### Prerequisites
 
@@ -10,12 +10,12 @@ _None_
 
 #### Install
 
-1. [Download and install JDK 8](https://adoptopenjdk.net/)
+1. [Download and install JDK 11](https://adoptium.net/)
 2. Once installed, verify that JDK binaries are properly on your PATH:
 
 ```
-$ javac -version
-javac 1.8.0
+➜  ~ javac -version
+javac 11.0.12
 ```
 ### Next Steps
 
