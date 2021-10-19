@@ -3,7 +3,7 @@
 _Get started_
  - [[Set up environment]]
    - [[Get the source]]
-   - [[Install JDK 8]]
+   - [[Install JDK 11]]
  - [[Run the site locally]]
  - [[Import into IDEA or Spring Tools Suite]]
  - [[Build everything]]
