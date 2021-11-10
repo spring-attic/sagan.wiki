@@ -9,11 +9,5 @@ _Get started_
  - [[Build everything]]
  - [[Run the Renderer Service]]
 
-_Run on Cloud Foundry_
- - [[Get started with Cloud Foundry]]
- - [[Run the site on Cloud Foundry]]
- - [[Configure Marketplace services]]
- - [[Manage authentication in Sagan]]
-
 **Other:**
  - [[About the name]]
