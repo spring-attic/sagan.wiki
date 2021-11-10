@@ -16,5 +16,4 @@ _Run on Cloud Foundry_
  - [[Manage authentication in Sagan]]
 
 **Other:**
- - [[Gradle tips]]
  - [[About the name]]
