@@ -15,15 +15,6 @@ _Run on Cloud Foundry_
  - [[Configure Marketplace services]]
  - [[Manage authentication in Sagan]]
 
-
-**Devops Playbook**
- - [[Export a PostgreSQL dump]]
- - [[Import a PostgreSQL dump]]
- - [[Retrieve access logs]]
- - [[Handle an outage]]
- - [How to remote debug Sagan](http://docs.spring.io/spring-boot/docs/current/reference/html/howto-build.html#howto-remote-debug-gradle-run)
- - [[Roll back from a failed deployment]]
-
 **Other:**
  - [[Gradle tips]]
  - [[About the name]]
